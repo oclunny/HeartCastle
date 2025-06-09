@@ -22430,7 +22430,7 @@ AA.Utils.Math = function() {};
         x: 218,
         y: 583
       },
-      symbol: "E"
+      symbol: "M1"
     });
   };
   _._getSecondarySkillSlot = function() {
