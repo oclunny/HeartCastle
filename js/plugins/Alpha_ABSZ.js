@@ -29386,3 +29386,4 @@ Window_SkillSelectorList = class Window_SkillSelectorList extends Window_Selecta
 //---------------------------------------------------------------------------
 
 //Plugin Alpha_ABSZ builded by PKD PluginBuilder 2.1 - 12.10.2022
+//Plugin made by the heartcastle team
